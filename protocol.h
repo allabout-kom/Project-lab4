@@ -1,3 +1,5 @@
+//在这里增加注释作为对B3文件的修改。
+
 #ifndef PROTOCOL_H
 #define PROTOCOL_H
 
