@@ -1,3 +1,4 @@
+//B3第二次修改，在merge之前
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

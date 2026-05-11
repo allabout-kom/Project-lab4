@@ -1,3 +1,4 @@
+#B3第二次修改，在merge之前
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c99 -O2
 LDFLAGS = -lm -lws2_32
